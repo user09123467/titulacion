@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>EcoMarket CBTis</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌱 EcoMarket CBTA</h1>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+
+<a href="carrito.html">
+
+🛒 Carrito
+
+<span id="contador">0</span>
+
+</a>
+
+<div id="usuario">
+
+<a href="login.html">
+
+👤 Iniciar sesión
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="busqueda">
+
+<input
+
+type="text"
+
+id="buscador"
+
+placeholder="Buscar productos..."
+
+onkeyup="buscarProducto()">
+
+</section>
+
+<section id="productos" class="productos">
+
+<!-- Se llena dsde Firebase -->
+
+</section>
+
+<script src="carrito.js"></script>
+
+<script type="module" src="productos.js"></script>
+
+<script src="buscador.js"></script>
+
+<script type="module" src="usuario.js"></script>
+
+</body>
+
+</html>
